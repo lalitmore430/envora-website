@@ -1,0 +1,14 @@
+ENVORA FACILITY SERVICES - TECHNOLOGY UPDATE
+
+Updated website:
+- Added Smart-FMS / Technology-Enabled Services navigation item.
+- Added a professional ENVORA Smart-FMS section.
+- Added digital workforce management, GPS attendance, digital cleaning checklists,
+  photo verification, Facility Quality Score, complaint management, performance
+  analytics and client reporting.
+- Kept the existing ENVORA logo asset and existing site structure.
+- Responsive styling included for mobile devices.
+
+This update describes the technology-enabled service model as a planned/operational
+service capability; avoid claiming features are live until the corresponding system
+is actually deployed.
