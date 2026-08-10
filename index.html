@@ -1,381 +1,301 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="ENVORA Facility Services — professional housekeeping, manpower, facility management and technology-enabled service monitoring across Mumbai and surrounding areas.">
-<meta name="theme-color" content="#071C2C">
-<title>ENVORA Facility Services | Reliable People. Quality Service.</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-
-<style>
-:root{
-  --navy:#071C2C; --navy2:#0D2D43; --teal:#00B39A; --teal2:#52E0CC;
-  --gold:#D9B76A; --ink:#142230; --muted:#647382; --bg:#F6F9FB;
-  --line:#E3EAEF; --white:#fff; --shadow:0 24px 70px rgba(7,28,44,.12);
-  --radius:24px;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Inter,Arial,sans-serif;color:var(--ink);line-height:1.65;background:#fff}
-h1,h2,h3,h4{font-family:Manrope,Inter,sans-serif;line-height:1.12}
-a{text-decoration:none;color:inherit}
-img{max-width:100%;display:block}
-.container{width:min(1180px,92%);margin:auto}
-.section{padding:96px 0}
-.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--teal);font-weight:800;text-transform:uppercase;letter-spacing:2px;font-size:.72rem;margin-bottom:15px}
-.eyebrow:before{content:"";width:30px;height:2px;background:var(--teal)}
-.title{font-size:clamp(2.15rem,4.4vw,3.65rem);color:var(--navy);letter-spacing:-1.5px;margin-bottom:17px}
-.lead{color:var(--muted);max-width:710px}
-.center{text-align:center}.center .lead{margin:auto}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:12px;padding:14px 21px;font-weight:800;border:1px solid transparent;transition:.25s}
-.btn-primary{background:var(--teal);color:#fff;box-shadow:0 12px 30px rgba(0,179,154,.24)}
-.btn-primary:hover{transform:translateY(-3px);background:#009D87}
-.btn-light{background:#fff;color:var(--navy)}
-.btn-light:hover{transform:translateY(-3px)}
-.btn-outline{border-color:rgba(255,255,255,.3);background:rgba(255,255,255,.06);color:#fff}
-.btn-outline:hover{background:rgba(255,255,255,.13)}
-.pill{display:inline-flex;align-items:center;gap:7px;padding:8px 12px;border:1px solid rgba(82,224,204,.28);border-radius:999px;background:rgba(82,224,204,.08);color:#BDF7EF;font-size:.73rem;font-weight:800;letter-spacing:.5px}
-
-/* Header */
-header{position:sticky;top:0;z-index:1000;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border-bottom:1px solid rgba(227,234,239,.9)}
-.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:25px}
-.brand img{width:190px;height:56px;object-fit:contain}
-.nav-links{display:flex;gap:27px;align-items:center;font-size:.87rem;font-weight:700;color:#425464}
-.nav-links a{transition:.2s}.nav-links a:hover{color:var(--teal)}
-.nav-cta{padding:11px 17px;border-radius:10px;background:var(--navy);color:#fff;font-size:.82rem;font-weight:800}
-.menu{display:none;border:0;background:none;font-size:1.55rem;color:var(--navy)}
-
-/* Hero */
-.hero{position:relative;overflow:hidden;color:#fff;background:
-radial-gradient(circle at 83% 15%,rgba(0,179,154,.22),transparent 30%),
-linear-gradient(135deg,#061925 0%,#0A2B41 57%,#073D45 100%)}
-.hero:before{content:"";position:absolute;width:520px;height:520px;border:1px solid rgba(255,255,255,.07);border-radius:50%;right:-200px;top:-230px}
-.hero-grid{min-height:700px;display:grid;grid-template-columns:1.05fr .95fr;gap:65px;align-items:center;padding:78px 0}
-.hero-kicker{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:21px}
-.hero h1{font-size:clamp(3.1rem,6.5vw,6.1rem);letter-spacing:-3.5px;max-width:760px}
-.hero h1 span{color:var(--teal2)}
-.hero-brandline{font-family:Manrope;font-size:clamp(1.2rem,2vw,1.7rem);font-weight:800;letter-spacing:1.8px;color:#fff;margin:18px 0 5px}
-.hero-brandline small{display:block;color:var(--teal2);font-size:.62em;letter-spacing:3.5px;margin-top:4px}
-.hero-copy{font-size:1.04rem;color:rgba(255,255,255,.72);max-width:650px;margin:21px 0 30px}
-.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
-.hero-trust{display:flex;gap:26px;flex-wrap:wrap;margin-top:35px;padding-top:25px;border-top:1px solid rgba(255,255,255,.14)}
-.hero-trust b{display:block;color:#fff;font-size:.86rem}.hero-trust span{color:rgba(255,255,255,.55);font-size:.74rem}
-.hero-visual{position:relative}
-.hero-visual:after{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid rgba(82,224,204,.25);border-radius:30px;z-index:0}
-.hero-visual img{position:relative;z-index:1;width:100%;height:540px;object-fit:cover;border-radius:28px;border:7px solid rgba(255,255,255,.08);box-shadow:0 35px 90px rgba(0,0,0,.34)}
-.hero-card{position:absolute;z-index:2;left:-28px;bottom:27px;background:#fff;color:var(--ink);padding:17px 19px;border-radius:17px;display:flex;align-items:center;gap:12px;box-shadow:var(--shadow)}
-.hero-card .tick{width:40px;height:40px;border-radius:50%;background:#E7FAF6;color:var(--teal);display:grid;place-items:center;font-weight:900}
-.hero-card b{display:block;font-family:Manrope;color:var(--navy);font-size:.88rem}.hero-card span{font-size:.72rem;color:var(--muted)}
-
-/* Trust bar */
-.trustbar{position:relative;margin-top:-38px;z-index:5}
-.trustbar-inner{background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);border-radius:20px;display:grid;grid-template-columns:repeat(4,1fr)}
-.trust-item{padding:22px 24px;border-right:1px solid var(--line)}
-.trust-item:last-child{border:0}
-.trust-item strong{font-family:Manrope;color:var(--navy);font-size:.94rem;display:block}.trust-item span{font-size:.74rem;color:var(--muted)}
-
-/* Services */
-.services-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px;margin-top:45px}
-.service{padding:29px;background:#fff;border:1px solid var(--line);border-radius:20px;transition:.25s;position:relative;overflow:hidden}
-.service:after{content:"";position:absolute;width:80px;height:80px;border-radius:50%;background:#EAF9F6;right:-28px;top:-28px}
-.service:hover{transform:translateY(-8px);box-shadow:var(--shadow);border-color:#BDEBE4}
-.service-icon{width:54px;height:54px;border-radius:16px;background:#EAF9F6;color:var(--teal);display:grid;place-items:center;font-size:1.4rem;margin-bottom:22px;position:relative;z-index:1}
-.service h3{color:var(--navy);font-size:1.08rem;margin-bottom:9px}.service p{font-size:.84rem;color:var(--muted)}
-.service a{display:inline-block;margin-top:18px;color:var(--teal);font-size:.78rem;font-weight:800}
-
-/* Technology */
-.tech{background:linear-gradient(135deg,#F2FBF9,#EFF7FA)}
-.tech-head{display:flex;justify-content:space-between;gap:35px;align-items:end}
-.tech-badge{color:var(--teal);font-weight:800;font-size:.8rem}
-.tech-layout{display:grid;grid-template-columns:.92fr 1.08fr;gap:22px;margin-top:45px}
-.tech-dashboard{background:var(--navy);border-radius:28px;padding:31px;color:#fff;box-shadow:var(--shadow);position:relative;overflow:hidden}
-.tech-dashboard:after{content:"";position:absolute;width:230px;height:230px;border:1px solid rgba(82,224,204,.14);border-radius:50%;right:-80px;top:-80px}
-.dashboard-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:25px}
-.dashboard-top h3{font-size:1.35rem}.live{font-size:.68rem;font-weight:800;color:#9DF3E5}
-.score{display:flex;align-items:end;gap:10px;margin:10px 0 23px}.score strong{font-size:4rem;line-height:1;color:var(--teal2)}.score span{color:rgba(255,255,255,.6);font-size:.75rem;margin-bottom:7px}
-.mini-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.mini{padding:14px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.05);border-radius:13px}.mini b{display:block;font-size:.76rem}.mini span{font-size:.68rem;color:rgba(255,255,255,.55)}
-.tech-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}
-.tech-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:21px;transition:.2s}.tech-card:hover{box-shadow:0 14px 35px rgba(7,28,44,.08);transform:translateY(-3px)}
-.tech-card .emoji{font-size:1.35rem}.tech-card h3{font-size:.98rem;color:var(--navy);margin:9px 0 5px}.tech-card p{font-size:.77rem;color:var(--muted)}
-
-/* About / Why */
-.split{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
-.about-photo{position:relative}.about-photo img{height:520px;width:100%;object-fit:cover;border-radius:27px}
-.about-tag{position:absolute;right:-18px;bottom:22px;background:var(--navy);color:#fff;border-radius:16px;padding:18px 22px;box-shadow:var(--shadow)}
-.about-tag b{font-size:1.4rem;color:var(--teal2);display:block}.about-tag span{font-size:.7rem;color:rgba(255,255,255,.65)}
-.list{display:grid;gap:13px;margin-top:27px}.list li{list-style:none;display:flex;gap:11px;color:#465767;font-size:.9rem}.list li:before{content:"✓";width:23px;height:23px;flex:none;border-radius:50%;background:#EAF9F6;color:var(--teal);display:grid;place-items:center;font-weight:900}
-.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px;margin-top:44px}
-.why{padding:27px;border:1px solid var(--line);border-radius:20px;background:#fff}
-.why-num{font-family:Manrope;font-weight:800;font-size:1.7rem;color:var(--teal);margin-bottom:10px}.why h3{font-size:1.03rem;color:var(--navy);margin-bottom:6px}.why p{font-size:.82rem;color:var(--muted)}
-
-/* Process / sectors */
-.process{display:grid;grid-template-columns:repeat(5,1fr);margin-top:48px}
-.step{text-align:center;padding:0 14px;position:relative}.step:not(:last-child):after{content:"";height:1px;background:#CDE5E0;position:absolute;top:29px;left:calc(50% + 35px);width:calc(100% - 70px)}
-.step-no{width:58px;height:58px;border-radius:50%;background:var(--navy);color:var(--teal2);display:grid;place-items:center;margin:0 auto 16px;font-family:Manrope;font-weight:800;position:relative;z-index:1}.step h3{font-size:.96rem;color:var(--navy);margin-bottom:6px}.step p{font-size:.76rem;color:var(--muted)}
-.sectors{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-top:38px}.sector{padding:20px;border:1px solid var(--line);border-radius:16px;background:#fff;font-weight:800;color:var(--navy);display:flex;align-items:center;gap:10px}.sector i{font-style:normal;color:var(--teal)}
-
-/* CTA */
-.cta{border-radius:30px;padding:58px 60px;background:
-radial-gradient(circle at 90% 10%,rgba(82,224,204,.18),transparent 27%),var(--navy);
-color:#fff;display:flex;justify-content:space-between;align-items:center;gap:35px;box-shadow:var(--shadow)}
-.cta h2{font-size:clamp(1.9rem,4vw,3rem);margin-bottom:11px}.cta p{color:rgba(255,255,255,.67);max-width:650px;font-size:.9rem}
-
-/* Contact */
-.contact{background:var(--bg)}
-.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:45px}
-.contact-items{display:grid;gap:12px;margin-top:27px}.contact-item{display:flex;gap:13px;padding:17px;border:1px solid var(--line);border-radius:15px;background:#fff}.contact-icon{width:41px;height:41px;border-radius:12px;background:#EAF9F6;color:var(--teal);display:grid;place-items:center;flex:none}.contact-item b{display:block;color:var(--navy);font-size:.82rem}.contact-item span{font-size:.77rem;color:var(--muted)}
-form{background:#fff;padding:29px;border:1px solid var(--line);border-radius:23px;box-shadow:var(--shadow);display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}label{font-size:.73rem;font-weight:800;color:var(--navy)}
-input,select,textarea{border:1px solid #D9E2E8;border-radius:10px;padding:12px 13px;font:inherit;font-size:.82rem;outline:0;background:#fff}input:focus,select:focus,textarea:focus{border-color:var(--teal);box-shadow:0 0 0 3px rgba(0,179,154,.1)}textarea{min-height:120px;resize:vertical}.note{font-size:.69rem;color:var(--muted);grid-column:1/-1}
-
-/* Footer */
-footer{background:#061522;color:#fff;padding:55px 0 25px}.footer-grid{display:grid;grid-template-columns:1.5fr .8fr .8fr 1fr;gap:35px}.footer-logo{background:#fff;border-radius:10px;padding:5px 10px;width:max-content}.footer-logo img{width:190px;height:55px;object-fit:contain}.footer-about{color:rgba(255,255,255,.55);font-size:.79rem;max-width:370px;margin-top:17px}footer h4{font-size:.9rem;margin-bottom:14px}footer ul{list-style:none;display:grid;gap:8px;color:rgba(255,255,255,.55);font-size:.75rem}footer li a:hover{color:var(--teal2)}.copyright{border-top:1px solid rgba(255,255,255,.1);margin-top:38px;padding-top:18px;color:rgba(255,255,255,.4);font-size:.68rem;display:flex;justify-content:space-between;gap:15px}
-
-/* Floating contact */
-.float-contact{position:fixed;right:18px;bottom:18px;z-index:900;display:grid;gap:8px;width:205px}.float-label{background:var(--navy);color:#fff;border-radius:10px;padding:7px;text-align:center;font-size:.66rem;font-weight:800;box-shadow:0 8px 22px rgba(0,0,0,.15)}.float-btn{display:flex;align-items:center;gap:9px;border-radius:13px;padding:10px 12px;color:#fff;box-shadow:0 10px 25px rgba(0,0,0,.18);transition:.2s}.float-btn:hover{transform:translateY(-2px)}.call{background:var(--navy)}.wa{background:#25D366}.float-icon{width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.16);display:grid;place-items:center}.float-btn b{display:block;font-size:.72rem}.float-btn small{font-size:.62rem;opacity:.85}
-
-/* Responsive */
-@media(max-width:980px){
- .nav-links{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;padding:18px 4%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.nav-links.open{display:flex}.menu{display:block}
- .hero-grid{grid-template-columns:1fr;padding:65px 0}.hero-visual{max-width:720px}.services-grid{grid-template-columns:repeat(2,1fr)}
- .trustbar-inner{grid-template-columns:repeat(2,1fr)}.trust-item:nth-child(2){border-right:0}.trust-item:nth-child(-n+2){border-bottom:1px solid var(--line)}
- .tech-layout,.split,.contact-grid{grid-template-columns:1fr}.why-grid{grid-template-columns:repeat(2,1fr)}.process{grid-template-columns:1fr;gap:28px}.step:not(:last-child):after{display:none}.sectors{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:repeat(2,1fr)}
-}
-@media(max-width:620px){
- .container{width:min(92%,560px)}.section{padding:68px 0}.brand img{width:165px;height:50px}.nav{height:68px}.nav-links{top:68px}.nav-cta{display:none}
- .hero-grid{min-height:auto;padding:58px 0 70px}.hero h1{font-size:clamp(2.8rem,14vw,4.1rem);letter-spacing:-2.2px}.hero-brandline{font-size:1.12rem}.hero-copy{font-size:.9rem}.hero-trust{gap:17px}.hero-visual img{height:390px}.hero-card{left:12px;bottom:18px}.hero-visual:after{inset:10px -8px -8px 8px}
- .trustbar{margin-top:-25px}.trustbar-inner{grid-template-columns:1fr}.trust-item{border-right:0!important;border-bottom:1px solid var(--line)}.trust-item:last-child{border-bottom:0}
- .services-grid,.why-grid,.sectors,.tech-cards,.footer-grid{grid-template-columns:1fr}.tech-head{display:block}.tech-badge{display:block;margin-top:14px}.mini-grid{grid-template-columns:1fr}.cta{padding:38px 25px;flex-direction:column;align-items:flex-start}.cta .btn{width:100%}
- .about-photo img{height:390px}.about-tag{right:12px}.contact-grid{gap:28px}form{grid-template-columns:1fr;padding:21px}.field.full,.note{grid-column:auto}.copyright{flex-direction:column}.float-contact{right:10px;bottom:10px;width:184px}
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ENVORA Facility Services - Professional housekeeping, manpower and facility management solutions in Mumbai.">
+  <title>ENVORA Facility Services | Reliable People. Quality Service.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --navy:#082b52; --navy2:#051d38; --gold:#c89b32; --gold2:#e1bd65;
+      --ink:#102238; --muted:#637287; --bg:#f6f8fb; --white:#fff; --line:#e5eaf0;
+      --shadow:0 18px 55px rgba(8,43,82,.12);
+      --radius:20px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:"DM Sans",Arial,sans-serif;color:var(--ink);background:var(--white);line-height:1.65}
+    a{text-decoration:none;color:inherit}
+    .container{width:min(1160px,92%);margin:auto}
+    .topbar{background:var(--navy2);color:#dfe8f2;font-size:13px;padding:8px 0}
+    .topbar .container{display:flex;justify-content:space-between;gap:20px}
+    header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav{min-height:118px;display:flex;align-items:center;gap:28px}
+    .brand{display:flex;align-items:center;min-width:300px}
+    .brand img{display:block;width:310px;max-width:100%;height:auto}
+    nav{margin-left:auto;display:flex;align-items:center;gap:24px;font-size:14px;font-weight:700;color:#29405a}
+    nav a:hover{color:var(--gold)}
+    .nav-cta{background:var(--navy);color:#fff!important;padding:12px 18px;border-radius:999px}
+    .menu{display:none;background:none;border:0;font-size:28px;color:var(--navy)}
+    .hero{position:relative;overflow:hidden;background:
+      linear-gradient(90deg,rgba(5,29,56,.96) 0%,rgba(5,29,56,.87) 48%,rgba(5,29,56,.42) 100%),
+      url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1800&q=85") center/cover;
+      color:#fff;padding:110px 0 105px}
+    .hero:after{content:"";position:absolute;inset:auto -10% -120px 35%;height:250px;background:rgba(200,155,50,.15);transform:rotate(-5deg)}
+    .hero-content{position:relative;z-index:2;max-width:760px}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--gold2);font-weight:800;letter-spacing:1.7px;text-transform:uppercase;font-size:12px}
+    .eyebrow:before{content:"";width:34px;height:2px;background:var(--gold)}
+    h1{font-family:"Playfair Display",Georgia,serif;font-size:clamp(46px,7vw,82px);line-height:1.02;margin:18px 0 10px;letter-spacing:-2px}
+    .hero-subtitle{font-size:clamp(20px,3vw,30px);font-weight:600;margin:0 0 18px;color:#f3f5f8}
+    .hero p{font-size:18px;max-width:680px;color:#dbe5ef;margin:0 0 30px}
+    .actions{display:flex;flex-wrap:wrap;gap:12px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 21px;border-radius:999px;font-weight:800;border:1px solid transparent;transition:.2s}
+    .btn-gold{background:var(--gold);color:#fff}
+    .btn-gold:hover{background:#b98925;transform:translateY(-1px)}
+    .btn-light{border-color:rgba(255,255,255,.35);color:#fff;background:rgba(255,255,255,.08)}
+    .btn-light:hover{background:rgba(255,255,255,.16)}
+    .trust-strip{background:#fff;box-shadow:var(--shadow);position:relative;margin:-38px auto 0;border-radius:18px;z-index:5;width:min(1040px,88%);display:grid;grid-template-columns:repeat(3,1fr)}
+    .trust{padding:23px 24px;border-right:1px solid var(--line)}
+    .trust:last-child{border-right:0}
+    .trust b{display:block;font-size:16px}.trust span{color:var(--muted);font-size:13px}
+    section{padding:90px 0}
+    .section-head{max-width:720px;margin-bottom:42px}
+    .kicker{font-size:12px;letter-spacing:1.7px;text-transform:uppercase;color:var(--gold);font-weight:900}
+    h2{font-family:"Playfair Display",Georgia,serif;font-size:clamp(34px,4vw,52px);line-height:1.1;margin:10px 0 14px;color:var(--navy)}
+    .lead{color:var(--muted);font-size:17px}
+    .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+    .card{border:1px solid var(--line);border-radius:var(--radius);padding:28px;background:#fff;box-shadow:0 8px 30px rgba(8,43,82,.05)}
+    .icon{width:48px;height:48px;border-radius:14px;background:#f6edd9;color:var(--gold);display:grid;place-items:center;font-size:23px;margin-bottom:20px}
+    .card h3{margin:0 0 8px;color:var(--navy);font-size:19px}.card p{margin:0;color:var(--muted);font-size:14px}
+    .smart{background:var(--navy2);color:#fff}
+    .smart h2{color:#fff}.smart .lead{color:#cdd8e5}
+    .smart-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}
+    .smart-panel{border:1px solid rgba(255,255,255,.13);border-radius:24px;padding:28px;background:rgba(255,255,255,.05)}
+    .feature-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:25px}
+    .feature{padding:15px;border:1px solid rgba(255,255,255,.12);border-radius:14px;background:rgba(255,255,255,.04)}
+    .feature b{display:block;color:#fff;margin-bottom:3px}.feature span{font-size:13px;color:#bfcddd}
+    .photo{width:100%;height:430px;object-fit:cover;border-radius:24px;box-shadow:var(--shadow)}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+    .about img{height:520px}
+    .ticks{display:grid;gap:13px;margin-top:25px}.tick{display:flex;gap:11px}.tick b{color:var(--navy)}
+    .process{background:var(--bg)} .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+    .step{padding:24px;border-radius:18px;background:#fff;border:1px solid var(--line)}
+    .num{font-size:12px;font-weight:900;color:var(--gold);letter-spacing:1px}.step h3{margin:8px 0 5px;color:var(--navy);font-size:17px}.step p{font-size:13px;color:var(--muted);margin:0}
+    .industries{display:flex;flex-wrap:wrap;gap:10px}.pill{border:1px solid var(--line);padding:12px 17px;border-radius:999px;background:#fff;font-weight:700;color:#2d4863}
+    .contact{background:linear-gradient(135deg,#f7f9fc,#eef3f8)}
+    .contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:30px}
+    .contact-box,.form{background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px;box-shadow:0 10px 35px rgba(8,43,82,.06)}
+    .contact-box h3{color:var(--navy);margin-top:0}
+    .person{padding:15px 0;border-bottom:1px solid var(--line)}.person:last-child{border-bottom:0}
+    .person b{display:block;color:var(--navy)}.person a{color:var(--gold);font-weight:800}
+    form{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+    label{font-size:12px;font-weight:800;color:#42566d;display:grid;gap:6px}
+    input,select,textarea{width:100%;padding:13px 14px;border:1px solid #d8e0e8;border-radius:12px;font:inherit;outline:none}
+    textarea{min-height:115px;resize:vertical}.full{grid-column:1/-1}
+    footer{background:#041a31;color:#b9c7d6;padding:50px 0 25px}.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:35px}
+    footer img{width:280px;background:#fff;border-radius:8px;padding:8px}.footer-title{color:#fff;font-weight:800;margin-bottom:10px}footer a:hover{color:#fff}
+    .copy{border-top:1px solid rgba(255,255,255,.1);margin-top:35px;padding-top:20px;font-size:12px}
+    .wa-float{position:fixed;right:20px;bottom:20px;z-index:60;display:flex;flex-direction:column;gap:9px}
+    .wa{background:#178b4a;color:#fff;padding:11px 15px;border-radius:999px;font-size:13px;font-weight:900;box-shadow:0 8px 25px rgba(0,0,0,.18)}
+    .wa:hover{background:#116c39}
+    @media(max-width:900px){
+      .nav{min-height:92px}.brand{min-width:0}.brand img{width:245px}nav{display:none}.menu{display:block;margin-left:auto}
+      .grid4{grid-template-columns:1fr 1fr}.smart-grid,.about,.contact-grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.footer-grid{grid-template-columns:1fr}
+      .photo{height:360px}.trust-strip{grid-template-columns:1fr}.trust{border-right:0;border-bottom:1px solid var(--line)}.trust:last-child{border-bottom:0}
+    }
+    @media(max-width:560px){
+      .topbar .container{justify-content:center}.topbar .hide-sm{display:none}
+      .brand img{width:205px}.hero{padding:75px 0 80px}h1{letter-spacing:-1px}.hero p{font-size:16px}
+      section{padding:65px 0}.grid4,.steps{grid-template-columns:1fr}.feature-list{grid-template-columns:1fr}
+      .photo{height:290px}.contact-box,.form{padding:22px}form{grid-template-columns:1fr}.full{grid-column:auto}
+      .wa-float{right:10px;bottom:10px}.wa{font-size:12px;padding:10px 12px}
+    }
+  </style>
 </head>
-
 <body>
-<header>
-  <div class="container nav">
-    <a class="brand" href="#home"><img src="envora-logo.jpg" alt="ENVORA Facility Services"></a>
-    <nav class="nav-links" id="navLinks">
-      <a href="#home">Home</a><a href="#services">Services</a><a href="#technology">Smart-FMS</a>
-      <a href="#about">About</a><a href="#why">Why ENVORA</a><a href="#contact">Contact</a>
-    </nav>
-    <a class="nav-cta" href="#contact">Request a Quote →</a>
-    <button class="menu" id="menuBtn" aria-label="Open menu">☰</button>
-  </div>
-</header>
+  <div class="topbar"><div class="container"><span>Professional Facility Solutions • Mumbai & surrounding areas</span><span class="hide-sm">Reliable People | Quality Service</span></div></div>
 
-<main>
-<section class="hero" id="home">
-  <div class="container hero-grid">
-    <div>
-      <div class="hero-kicker"><span class="pill">● PROFESSIONAL FACILITY SOLUTIONS</span><span class="pill">MUMBAI & SURROUNDING AREAS</span></div>
-      <div class="hero-brandline">ENVORA FACILITY SERVICES<small>RELIABLE PEOPLE • QUALITY SERVICE</small></div>
-      <h1>Cleaner spaces.<br><span>Better facilities.</span></h1>
-      <p class="hero-copy">Professional housekeeping, manpower and facility management solutions — supported by structured supervision and technology-enabled service monitoring.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#contact">Request a Site Visit →</a>
-        <a class="btn btn-outline" href="#services">Explore Services</a>
-      </div>
-      <div class="hero-trust">
-        <div><b>✓ Trained Workforce</b><span>Professional site teams</span></div>
-        <div><b>✓ Quality Supervision</b><span>Regular service checks</span></div>
-        <div><b>✓ Smart Monitoring</b><span>Digital service records</span></div>
-      </div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="ENVORA Facility Services home">
+        <img src="assets/envora-logo.png" alt="ENVORA Facility Services logo">
+      </a>
+      <nav id="navLinks">
+        <a href="#services">Services</a><a href="#smart-fms">Smart-FMS</a><a href="#about">About</a>
+        <a href="#why">Why ENVORA</a><a href="#contact">Contact</a><a class="nav-cta" href="#contact">Request a Quote</a>
+      </nav>
+      <button class="menu" onclick="toggleMenu()" aria-label="Open menu">☰</button>
     </div>
-    <div class="hero-visual">
-      <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1200&q=90" alt="Professional facility housekeeping service">
-      <div class="hero-card"><div class="tick">✓</div><div><b>Service you can measure</b><span>Clean • Safe • Efficient</span></div></div>
-    </div>
-  </div>
-</section>
+  </header>
 
-<div class="container trustbar">
-  <div class="trustbar-inner">
-    <div class="trust-item"><strong>Housekeeping</strong><span>Daily, periodic & deep cleaning</span></div>
-    <div class="trust-item"><strong>Manpower</strong><span>Reliable facility personnel</span></div>
-    <div class="trust-item"><strong>Facility Management</strong><span>Operations & supervision</span></div>
-    <div class="trust-item"><strong>Technology Enabled</strong><span>Digital monitoring & reporting</span></div>
-  </div>
-</div>
-
-<section class="section" id="services">
-  <div class="container center">
-    <div class="eyebrow">What We Do</div>
-    <h2 class="title">One partner for your everyday facility needs.</h2>
-    <p class="lead">Professional services designed around your facility, workforce requirement, operating schedule and quality expectations.</p>
-    <div class="services-grid">
-      <article class="service"><div class="service-icon">🧹</div><h3>Housekeeping</h3><p>Daily housekeeping, washroom sanitation, surface care, waste handling and deep-clean programs.</p><a href="#contact">Enquire →</a></article>
-      <article class="service"><div class="service-icon">👥</div><h3>Manpower Services</h3><p>Housekeeping, janitorial, support and facility personnel with defined duties and supervision.</p><a href="#contact">Enquire →</a></article>
-      <article class="service"><div class="service-icon">🏢</div><h3>Facility Management</h3><p>Structured operations, site supervision, vendor coordination and preventive support.</p><a href="#contact">Enquire →</a></article>
-      <article class="service"><div class="service-icon">✨</div><h3>Specialized Cleaning</h3><p>Floor care, glass cleaning, deep cleaning and customized periodic cleaning solutions.</p><a href="#contact">Enquire →</a></article>
-    </div>
-  </div>
-</section>
-
-<section class="section tech" id="technology">
-  <div class="container">
-    <div class="tech-head">
-      <div><div class="eyebrow">Technology-Enabled Services</div><h2 class="title">ENVORA Smart-FMS</h2><p class="lead">Turn routine housekeeping into a more visible, trackable and accountable facility operation.</p></div>
-      <div class="tech-badge">DIGITAL WORKFORCE • TASKS • QUALITY • REPORTING</div>
-    </div>
-    <div class="tech-layout">
-      <div class="tech-dashboard">
-        <div class="dashboard-top"><h3>Facility performance</h3><span class="live">● MONITORING READY</span></div>
-        <div class="score"><strong>92</strong><span>Quality score / 100</span></div>
-        <div class="mini-grid">
-          <div class="mini"><b>Attendance</b><span>Time + location records</span></div>
-          <div class="mini"><b>Tasks</b><span>Digital checklists</span></div>
-          <div class="mini"><b>Inspections</b><span>Supervisor audits</span></div>
-          <div class="mini"><b>Complaints</b><span>Track & resolve</span></div>
-          <div class="mini"><b>Photos</b><span>Work verification</span></div>
-          <div class="mini"><b>Reports</b><span>Client-ready data</span></div>
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <span class="eyebrow">Professional Facility Solutions</span>
+        <h1>ENVORA FACILITY SERVICES</h1>
+        <div class="hero-subtitle">Reliable People | Quality Service</div>
+        <p>Professional housekeeping, manpower and facility management solutions for residential societies, offices, commercial spaces and other facilities — supported by structured supervision and technology-enabled service monitoring.</p>
+        <div class="actions">
+          <a class="btn btn-gold" href="#contact">Request a Site Visit →</a>
+          <a class="btn btn-light" href="#services">Explore Services</a>
         </div>
       </div>
-      <div class="tech-cards">
-        <article class="tech-card"><div class="emoji">📱</div><h3>Digital Workforce</h3><p>Employee profiles, deployment records and workforce visibility.</p></article>
-        <article class="tech-card"><div class="emoji">📍</div><h3>GPS Attendance</h3><p>Time and location-based attendance records for site teams.</p></article>
-        <article class="tech-card"><div class="emoji">🧹</div><h3>Cleaning Checklists</h3><p>Standardized tasks to make daily service delivery trackable.</p></article>
-        <article class="tech-card"><div class="emoji">📷</div><h3>Photo Verification</h3><p>Use photographs where appropriate to support service verification.</p></article>
-        <article class="tech-card"><div class="emoji">⭐</div><h3>Quality Score</h3><p>Structured scoring to identify gaps and corrective actions.</p></article>
-        <article class="tech-card"><div class="emoji">🚨</div><h3>Complaint Tracking</h3><p>Record, assign, resolve and review service complaints.</p></article>
+    </section>
+
+    <div class="trust-strip">
+      <div class="trust"><b>✓ Trained Workforce</b><span>Professional site teams</span></div>
+      <div class="trust"><b>✓ Quality Supervision</b><span>Regular service checks</span></div>
+      <div class="trust"><b>✓ Smart Monitoring</b><span>Digital service records</span></div>
+    </div>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-head"><span class="kicker">What We Do</span><h2>One partner for your everyday facility needs.</h2><p class="lead">Professional services designed around your facility, workforce requirement, operating schedule and quality expectations.</p></div>
+        <div class="grid4">
+          <article class="card"><div class="icon">🧹</div><h3>Housekeeping</h3><p>Daily housekeeping, washroom sanitation, surface care, waste handling and deep-clean programs.</p></article>
+          <article class="card"><div class="icon">👥</div><h3>Manpower Services</h3><p>Housekeeping, janitorial, support and facility personnel with defined duties and supervision.</p></article>
+          <article class="card"><div class="icon">🏢</div><h3>Facility Management</h3><p>Structured operations, site supervision, vendor coordination and preventive support.</p></article>
+          <article class="card"><div class="icon">✨</div><h3>Specialized Cleaning</h3><p>Floor care, glass cleaning, deep cleaning and customized periodic cleaning solutions.</p></article>
+        </div>
       </div>
-    </div>
-  </div>
-</section>
+    </section>
 
-<section class="section" id="about">
-  <div class="container split">
-    <div class="about-photo">
-      <img src="https://images.unsplash.com/photo-1585421514284-efb74c2b69ba?auto=format&fit=crop&w=1100&q=90" alt="Professional cleaning and facility service">
-      <div class="about-tag"><b>ENVORA</b><span>Reliable people. Quality service.</span></div>
-    </div>
-    <div>
-      <div class="eyebrow">About ENVORA</div>
-      <h2 class="title">A dependable partner for cleaner, better-managed facilities.</h2>
-      <p class="lead">ENVORA Facility Services brings together trained people, systematic supervision and technology-enabled processes to deliver professional facility support.</p>
-      <ul class="list">
-        <li>Service plans customized to your facility and operating schedule.</li>
-        <li>Clear responsibilities for every deployed team member.</li>
-        <li>Regular quality checks and structured client feedback.</li>
-        <li>Flexible manpower and cleaning schedules.</li>
-        <li>Transparent scope of work and professional communication.</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="why" style="background:#F8FAFC">
-  <div class="container center">
-    <div class="eyebrow">Why ENVORA</div>
-    <h2 class="title">Reliability is built into the way we work.</h2>
-    <p class="lead">Our service model focuses on dependable people, consistent standards, visible supervision and responsive support.</p>
-    <div class="why-grid">
-      <div class="why"><div class="why-num">01</div><h3>Trained Workforce</h3><p>Personnel are briefed on duties, conduct and service expectations.</p></div>
-      <div class="why"><div class="why-num">02</div><h3>Quality Supervision</h3><p>Regular supervisory checks help maintain consistent standards.</p></div>
-      <div class="why"><div class="why-num">03</div><h3>Customized Plans</h3><p>Manpower, frequency and scope can be adapted to your facility.</p></div>
-      <div class="why"><div class="why-num">04</div><h3>Clear Scope</h3><p>Transparent service requirements make quotations easier to understand.</p></div>
-      <div class="why"><div class="why-num">05</div><h3>Responsive Support</h3><p>Clear communication for requests, feedback and issue resolution.</p></div>
-      <div class="why"><div class="why-num">06</div><h3>Safety Focus</h3><p>Responsible procedures with attention to workplace safety and cleanliness.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="container center">
-    <div class="eyebrow">Our Process</div>
-    <h2 class="title">Simple, systematic, accountable.</h2>
-    <div class="process">
-      <div class="step"><div class="step-no">01</div><h3>Assess</h3><p>Understand the site and priorities.</p></div>
-      <div class="step"><div class="step-no">02</div><h3>Plan</h3><p>Build the right service structure.</p></div>
-      <div class="step"><div class="step-no">03</div><h3>Deploy</h3><p>Place the right team on site.</p></div>
-      <div class="step"><div class="step-no">04</div><h3>Monitor</h3><p>Check quality and collect feedback.</p></div>
-      <div class="step"><div class="step-no">05</div><h3>Improve</h3><p>Refine service using performance data.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="section" style="padding-top:20px">
-  <div class="container center">
-    <div class="eyebrow">Industries We Serve</div>
-    <h2 class="title">Flexible support for different facilities.</h2>
-    <div class="sectors">
-      <div class="sector"><i>◆</i> Corporate Offices</div><div class="sector"><i>◆</i> Housing Societies</div>
-      <div class="sector"><i>◆</i> Schools & Colleges</div><div class="sector"><i>◆</i> Hospitals & Clinics</div>
-      <div class="sector"><i>◆</i> Retail & Showrooms</div><div class="sector"><i>◆</i> Commercial Buildings</div>
-      <div class="sector"><i>◆</i> Industrial Facilities</div><div class="sector"><i>◆</i> Hospitality</div>
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="container"><div class="cta">
-    <div><h2>Ready for a cleaner, better-managed facility?</h2><p>Tell us your location, service requirement and approximate manpower need. We can help you plan the right facility service structure.</p></div>
-    <a class="btn btn-primary" href="#contact">Request a Site Visit →</a>
-  </div></div>
-</section>
-
-<section class="section contact" id="contact">
-  <div class="container contact-grid">
-    <div>
-      <div class="eyebrow">Contact ENVORA</div><h2 class="title">Let's discuss your facility requirements.</h2>
-      <p class="lead">Send a business enquiry and the form will open WhatsApp with your requirement ready to send.</p>
-      <div class="contact-items">
-        <div class="contact-item"><div class="contact-icon">☎</div><div><b>Lalit More</b><span>7977295657</span></div></div>
-        <div class="contact-item"><div class="contact-icon">☎</div><div><b>Vivek Posate</b><span>7400236019</span></div></div>
-        <div class="contact-item"><div class="contact-icon">⌖</div><div><b>Service Area</b><span>Mumbai & surrounding areas, Maharashtra</span></div></div>
+    <section class="smart" id="smart-fms">
+      <div class="container smart-grid">
+        <div>
+          <span class="kicker">Technology-Enabled Services</span>
+          <h2>ENVORA Smart-FMS</h2>
+          <p class="lead">Turn routine housekeeping into a more visible, trackable and accountable facility operation through structured digital processes.</p>
+          <div class="feature-list">
+            <div class="feature"><b>Digital Workforce</b><span>Employee profiles and deployment visibility.</span></div>
+            <div class="feature"><b>Attendance Records</b><span>Time and location-based workforce records.</span></div>
+            <div class="feature"><b>Cleaning Checklists</b><span>Standardized daily tasks and service routines.</span></div>
+            <div class="feature"><b>Supervisor Inspections</b><span>Structured site checks and corrective follow-up.</span></div>
+            <div class="feature"><b>Complaint Tracking</b><span>Record, assign, resolve and review issues.</span></div>
+            <div class="feature"><b>Photo Verification</b><span>Visual support for service verification where appropriate.</span></div>
+            <div class="feature"><b>Reports</b><span>Clear service information for client review.</span></div>
+            <div class="feature"><b>Quality Monitoring</b><span>Identify service gaps and improvement actions.</span></div>
+          </div>
+        </div>
+        <div class="smart-panel">
+          <img class="photo" src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1200&q=85" alt="Professional housekeeping service">
+        </div>
       </div>
+    </section>
+
+    <section id="about">
+      <div class="container about">
+        <img class="photo" src="https://images.unsplash.com/photo-1521791055366-0d553872125f?auto=format&fit=crop&w=1200&q=85" alt="Professional facility service team">
+        <div>
+          <span class="kicker">About ENVORA</span><h2>A dependable partner for cleaner, better-managed facilities.</h2>
+          <p class="lead">ENVORA Facility Services brings together trained people, systematic supervision and technology-enabled processes to deliver professional facility support.</p>
+          <div class="ticks">
+            <div class="tick">✓ <b>Service plans customized to your facility and operating schedule.</b></div>
+            <div class="tick">✓ <b>Clear responsibilities for every deployed team member.</b></div>
+            <div class="tick">✓ <b>Regular quality checks and structured client feedback.</b></div>
+            <div class="tick">✓ <b>Flexible manpower and cleaning schedules.</b></div>
+            <div class="tick">✓ <b>Transparent scope of work and professional communication.</b></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="why" class="process">
+      <div class="container">
+        <div class="section-head"><span class="kicker">Why ENVORA</span><h2>Reliability is built into the way we work.</h2><p class="lead">Our service model focuses on dependable people, consistent standards, visible supervision and responsive support.</p></div>
+        <div class="grid4">
+          <article class="card"><div class="icon">01</div><h3>Trained Workforce</h3><p>Personnel are briefed on duties, conduct and service expectations.</p></article>
+          <article class="card"><div class="icon">02</div><h3>Quality Supervision</h3><p>Regular supervisory checks help maintain consistent standards.</p></article>
+          <article class="card"><div class="icon">03</div><h3>Customized Plans</h3><p>Manpower, frequency and scope can be adapted to your facility.</p></article>
+          <article class="card"><div class="icon">04</div><h3>Clear Scope</h3><p>Transparent service requirements make quotations easier to understand.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="process">
+      <div class="container">
+        <div class="section-head"><span class="kicker">Our Process</span><h2>Simple, systematic, accountable.</h2></div>
+        <div class="steps">
+          <div class="step"><div class="num">01</div><h3>Assess</h3><p>Understand the site and priorities.</p></div>
+          <div class="step"><div class="num">02</div><h3>Plan</h3><p>Build the right service structure.</p></div>
+          <div class="step"><div class="num">03</div><h3>Deploy</h3><p>Place the right team on site.</p></div>
+          <div class="step"><div class="num">04</div><h3>Monitor</h3><p>Check quality and collect feedback.</p></div>
+          <div class="step"><div class="num">05</div><h3>Improve</h3><p>Refine service using performance information.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head"><span class="kicker">Industries We Serve</span><h2>Flexible support for different facilities.</h2></div>
+        <div class="industries">
+          <span class="pill">Corporate Offices</span><span class="pill">Housing Societies</span><span class="pill">Schools & Colleges</span>
+          <span class="pill">Hospitals & Clinics</span><span class="pill">Retail & Showrooms</span><span class="pill">Commercial Buildings</span>
+          <span class="pill">Industrial Facilities</span><span class="pill">Hospitality</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-box">
+          <span class="kicker">Contact ENVORA</span><h2>Let's discuss your facility requirements.</h2>
+          <p class="lead">Tell us your location, service requirement and approximate manpower need. We can help you plan the right facility service structure.</p>
+          <div class="person"><b>Lalit More</b><a href="tel:+917977295657">7977295657</a></div>
+          <div class="person"><b>Vivek Posate</b><a href="tel:+917400236019">7400236019</a></div>
+          <div class="person"><b>Service Area</b><span>Mumbai & surrounding areas, Maharashtra</span></div>
+          <div class="actions" style="margin-top:20px">
+            <a class="btn btn-gold" href="https://wa.me/917977295657?text=Hello%20ENVORA%20Facility%20Services%2C%20I%20would%20like%20to%20discuss%20a%20facility%20service%20requirement.">WhatsApp Lalit</a>
+            <a class="btn" style="background:#178b4a;color:#fff" href="https://wa.me/917400236019?text=Hello%20ENVORA%20Facility%20Services%2C%20I%20would%20like%20to%20discuss%20a%20facility%20service%20requirement.">WhatsApp Vivek</a>
+          </div>
+        </div>
+
+        <div class="form">
+          <h3 style="color:var(--navy);margin-top:0">Business Enquiry</h3>
+          <p style="color:var(--muted);font-size:14px">Submit your requirement and choose the WhatsApp contact you want to send it to.</p>
+          <form id="enquiryForm">
+            <label>FULL NAME *<input id="name" required placeholder="Your name"></label>
+            <label>COMPANY / ORGANIZATION<input id="company" placeholder="Company name"></label>
+            <label>PHONE *<input id="phone" required placeholder="Your phone number"></label>
+            <label>EMAIL<input id="email" type="email" placeholder="you@example.com"></label>
+            <label>SERVICE REQUIRED *<select id="service" required><option value="">Select service</option><option>Housekeeping</option><option>Manpower Services</option><option>Facility Management</option><option>Specialized Cleaning</option><option>Smart-FMS / Monitoring</option></select></label>
+            <label>LOCATION / CITY<input id="location" placeholder="Facility location"></label>
+            <label class="full">REQUIREMENTS<textarea id="requirements" placeholder="Tell us about your facility, manpower requirement and preferred service schedule"></textarea></label>
+            <div class="full actions">
+              <button type="button" class="btn btn-gold" onclick="sendWhatsApp('917977295657')">Send to Lalit on WhatsApp →</button>
+              <button type="button" class="btn" style="background:#178b4a;color:#fff" onclick="sendWhatsApp('917400236019')">Send to Vivek on WhatsApp →</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div><img src="assets/envora-logo.png" alt="ENVORA Facility Services"><p>Professional housekeeping, manpower and facility management solutions focused on clean, safe and efficiently managed spaces.</p></div>
+      <div><div class="footer-title">Services</div><p><a href="#services">Housekeeping</a><br><a href="#services">Manpower</a><br><a href="#services">Facility Management</a><br><a href="#services">Specialized Cleaning</a></p></div>
+      <div><div class="footer-title">Business Enquiries</div><p><a href="tel:+917977295657">Lalit More: 7977295657</a><br><a href="tel:+917400236019">Vivek Posate: 7400236019</a><br>Mumbai, Maharashtra</p></div>
     </div>
-    <form id="quoteForm">
-      <div class="field"><label>FULL NAME *</label><input name="name" required placeholder="Your name"></div>
-      <div class="field"><label>COMPANY / ORGANIZATION</label><input name="company" placeholder="Company name"></div>
-      <div class="field"><label>PHONE *</label><input name="phone" required type="tel" placeholder="Your phone number"></div>
-      <div class="field"><label>EMAIL</label><input name="email" type="email" placeholder="you@example.com"></div>
-      <div class="field"><label>SERVICE REQUIRED *</label><select name="service" required><option value="">Select a service</option><option>Housekeeping</option><option>Manpower</option><option>Facility Management</option><option>Deep / Specialized Cleaning</option><option>Other</option></select></div>
-      <div class="field"><label>LOCATION / CITY</label><input name="location" placeholder="Facility location"></div>
-      <div class="field full"><label>REQUIREMENTS</label><textarea name="message" placeholder="Tell us about your facility, area, manpower requirement and schedule."></textarea></div>
-      <div class="note">Your enquiry will be prepared for WhatsApp to ENVORA.</div>
-      <button class="btn btn-primary field full" type="submit">Send Enquiry on WhatsApp →</button>
-    </form>
+    <div class="container copy">© 2026 ENVORA Facility Services. All Rights Reserved. • Reliable People | Quality Service</div>
+  </footer>
+
+  <div class="wa-float">
+    <a class="wa" href="https://wa.me/917977295657?text=Hello%20ENVORA%20Facility%20Services%2C%20I%20would%20like%20a%20business%20enquiry.">✆ WhatsApp Lalit</a>
+    <a class="wa" href="https://wa.me/917400236019?text=Hello%20ENVORA%20Facility%20Services%2C%20I%20would%20like%20a%20business%20enquiry.">✆ WhatsApp Vivek</a>
   </div>
-</section>
-</main>
 
-<footer>
-<div class="container">
-  <div class="footer-grid">
-    <div><a class="footer-logo" href="#home"><img src="envora-logo.jpg" alt="ENVORA Facility Services"></a><p class="footer-about">Professional housekeeping, manpower and facility management solutions focused on clean, safe and efficiently managed spaces.</p></div>
-    <div><h4>Services</h4><ul><li><a href="#services">Housekeeping</a></li><li><a href="#services">Manpower</a></li><li><a href="#services">Facility Management</a></li><li><a href="#services">Specialized Cleaning</a></li></ul></div>
-    <div><h4>Company</h4><ul><li><a href="#about">About ENVORA</a></li><li><a href="#why">Why ENVORA</a></li><li><a href="#technology">Smart-FMS</a></li><li><a href="#contact">Contact</a></li></ul></div>
-    <div><h4>Business Enquiries</h4><ul><li>Lalit More: 7977295657</li><li>Vivek Posate: 7400236019</li><li>Mumbai, Maharashtra</li></ul></div>
-  </div>
-  <div class="copyright"><span>© 2026 ENVORA Facility Services. All Rights Reserved.</span><span>RELIABLE PEOPLE • QUALITY SERVICE</span></div>
-</div>
-</footer>
-
-<div class="float-contact">
-  <div class="float-label">QUICK BUSINESS ENQUIRY</div>
-  <a class="float-btn call" href="tel:+917977295657"><span class="float-icon">☎</span><span><b>Call ENVORA</b><small>7977295657</small></span></a>
-  <a class="float-btn wa" href="https://wa.me/917977295657?text=Hello%20ENVORA%2C%20I%20would%20like%20to%20enquire%20about%20your%20facility%20services." target="_blank" rel="noopener"><span class="float-icon">✆</span><span><b>WhatsApp ENVORA</b><small>Send your requirement</small></span></a>
-</div>
-
-<script>
-const menuBtn=document.getElementById('menuBtn'), navLinks=document.getElementById('navLinks');
-menuBtn.addEventListener('click',()=>navLinks.classList.toggle('open'));
-document.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('open')));
-document.getElementById('quoteForm').addEventListener('submit',function(e){
- e.preventDefault();
- const d=new FormData(this);
- const msg =
- `ENVORA Facility Services Enquiry\n\n`+
- `Name: ${d.get('name')||''}\nCompany: ${d.get('company')||''}\nPhone: ${d.get('phone')||''}\n`+
- `Email: ${d.get('email')||''}\nService: ${d.get('service')||''}\nLocation: ${d.get('location')||''}\n`+
- `Requirements: ${d.get('message')||''}`;
- window.open('https://wa.me/917977295657?text='+encodeURIComponent(msg),'_blank');
-});
-</script>
+  <script>
+    function toggleMenu(){
+      const nav=document.getElementById('navLinks');
+      if(nav.style.display==='flex'){nav.style.display='none';}
+      else{nav.style.display='flex';nav.style.position='absolute';nav.style.top='92px';nav.style.right='4%';nav.style.flexDirection='column';nav.style.alignItems='stretch';nav.style.background='#fff';nav.style.padding='18px';nav.style.border='1px solid #e5eaf0';nav.style.borderRadius='16px';nav.style.boxShadow='0 15px 40px rgba(0,0,0,.12)';}
+    }
+    function sendWhatsApp(number){
+      const name=document.getElementById('name').value.trim();
+      const company=document.getElementById('company').value.trim();
+      const phone=document.getElementById('phone').value.trim();
+      const email=document.getElementById('email').value.trim();
+      const service=document.getElementById('service').value;
+      const location=document.getElementById('location').value.trim();
+      const requirements=document.getElementById('requirements').value.trim();
+      if(!name || !phone || !service){alert('Please fill Name, Phone and Service Required.');return;}
+      const text=`ENVORA Facility Services - Business Enquiry%0A%0AName: ${encodeURIComponent(name)}%0ACompany: ${encodeURIComponent(company)}%0APhone: ${encodeURIComponent(phone)}%0AEmail: ${encodeURIComponent(email)}%0AService: ${encodeURIComponent(service)}%0ALocation: ${encodeURIComponent(location)}%0ARequirements: ${encodeURIComponent(requirements)}`;
+      window.open(`https://wa.me/${number}?text=${text}`,'_blank');
+    }
+  </script>
 </body>
 </html>
